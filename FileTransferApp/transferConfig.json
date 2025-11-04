@@ -1,0 +1,18 @@
+{
+  "transfers": [
+    {
+      "from_ip": "192.168.130.12",
+      "from_dir": "C:\\IT\\FT_Test\\*.txt",
+      "from_os": "Windows",
+      "from_username": "mcblk\\techadmin_thaha",
+      "from_password": "@Aug@2025!",
+      "to_ip": "192.168.130.8",
+      "to_dir": "C:\\IT\\FT_Test",
+      "to_os": "Windows",
+      "to_username": "mcblk\\techadmin_thaha",
+      "to_password": "@Aug@2025!",
+      "frequency": 1,
+      "last_process_time": "2025-11-03T00:00:00"
+    }
+  ]
+}
